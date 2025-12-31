@@ -1,2 +1,2 @@
 # FAMSVM
-This repository is for storing all the data and codes for the paper 'Factor Analysis of Multivariate Stochastic Volatility Model' submitted to Journal of the American Statistical Association,
+This repository is for storing all the data and codes for the paper 'Factor Analysis of Multivariate Stochastic Volatility Model' submitted to Journal of the American Statistical Association.
