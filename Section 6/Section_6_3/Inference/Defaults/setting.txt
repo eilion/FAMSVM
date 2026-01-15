@@ -1,0 +1,3 @@
+max_nFactors: 40
+kernel: SE
+nu_0: 10
