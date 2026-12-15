@@ -1,5 +1,0 @@
-max_nFactors: 40
-kernel: SE
-nu_0: inf
-CV_rate: 20
-nTrials: 6
