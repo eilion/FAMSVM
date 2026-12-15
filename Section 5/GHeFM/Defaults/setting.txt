@@ -1,4 +1,0 @@
-max_nFactors: 12
-kernel: SE
-CV_rate: 20
-nTrials: 12
