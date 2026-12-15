@@ -1,0 +1,2 @@
+max_nFactors: 30
+kernel: SE

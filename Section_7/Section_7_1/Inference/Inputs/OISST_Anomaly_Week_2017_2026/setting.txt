@@ -1,0 +1,2 @@
+max_nFactors: 60
+CV_rate: 20
